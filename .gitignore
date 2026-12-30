@@ -1,0 +1,18 @@
+/build/
+__pycache__/
+*.vpk
+
+# Device data and local captures
+/device-data/
+/captures/
+/screenshots/
+identity.secret
+identity.public
+network.txt
+networks.d/
+peers.d/
+*.log
+*.pcap
+*.pcapng
+*.core
+*.dmp
